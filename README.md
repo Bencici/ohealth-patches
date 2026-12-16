@@ -13,7 +13,11 @@ Projet personnel, sans lien avec OnePlus, HeyTap ni Morphe, fourni sans garantie
 ni morceau d'OHealth : chacun télécharge l'appli d'origine et la patche sur son appareil.
 
 <!-- PATCHES_START -->
-La liste des versions apparaîtra ici à la première publication.
+> **[v1.0.0-dev.1](https://github.com/Bencici/ohealth-patches/releases/tag/v1.0.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**7 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**OHealth**](PATCHES.md#ohealth-comheytaphealthinternational) | 7 | `5.1.16_6754b7e_261203` | [`com.heytap.health.international`](https://play.google.com/store/apps/details?id=com.heytap.health.international) |
 <!-- PATCHES_END -->
 
 ## Le problème
